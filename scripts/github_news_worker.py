@@ -20,6 +20,7 @@ import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 SITE_URL = os.environ.get("SITE_URL", "https://gleamnews.wuaze.com").rstrip("/")
@@ -138,23 +139,20 @@ def translate_text_gtx(text: str, target: str = "en", source: str = "ar") -> str
     return ""
 
 
-def parse_rss_items(xml_text: str, catalog_key: str, default_pub: str) -> list:
+def _parse_rss_base(xml_text: str, catalog_key: str, default_pub: str) -> list:
     items = []
     try:
         root = ET.fromstring(xml_text)
     except Exception:
         return items
-
     for item in root.findall(".//item")[:7]:
         title = (item.findtext("title") or "").strip()
         title = re.sub(r"\s+-\s+[^-]+$", "", title).strip()
         if len(title) < 12:
             continue
-        raw_link = (item.findtext("link") or "").strip()
-        link = resolve_bing_url(raw_link)
+        link = resolve_bing_url((item.findtext("link") or "").strip())
         desc = re.sub(r"<[^>]+>", " ", (item.findtext("description") or "")).strip()
         desc = re.sub(r"\s+", " ", desc)
-
         img = ""
         pub = default_pub
         for child in item.iter():
@@ -166,34 +164,41 @@ def parse_rss_items(xml_text: str, catalog_key: str, default_pub: str) -> list:
             elif (tag_lower.endswith("thumbnail") or tag_lower.endswith("content")) and child.attrib.get("url", "").startswith("http"):
                 if not img:
                     img = child.attrib["url"].strip()
-
         if not item_acceptable(title, desc):
             continue
-        pub = safe_publisher(pub, link)
-        details = extract_article_details(link, title)
-        if not img and details["image"]:
-            img = details["image"]
-
-        excerpt = limit_excerpt(desc, 280)
-        content_html = f"<p>{html_lib.escape(excerpt)}</p>" if excerpt else ""
-
-        title_en = translate_text_gtx(title, "en", "ar")
-        excerpt_en = translate_text_gtx(desc[:240], "en", "ar") if desc else ""
-
-        items.append({
-            "title": title,
-            "title_en": title_en,
-            "excerpt": excerpt,
-            "excerpt_en": excerpt_en,
-            "content": content_html,
-            "image": img,
-            "link": link,
-            "publisher": pub,
-            "catalog_key": catalog_key,
-            "is_breaking": 1 if any(w in title for w in ["عاجل", "الآن", "انفجار", "غارات", "قرار جمهوري"]) else 0,
-            "published_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
-        })
+        items.append({"title": title, "link": link, "desc": desc, "img": img,
+                      "pub": safe_publisher(pub, link), "catalog_key": catalog_key})
     return items
+
+
+def _enrich_item(base: dict) -> dict:
+    title, desc, img = base["title"], base["desc"], base["img"]
+    details = extract_article_details(base["link"], title)
+    if not img and details["image"]:
+        img = details["image"]
+    excerpt = limit_excerpt(desc, 280)
+    return {
+        "title": title,
+        "title_en": translate_text_gtx(title, "en", "ar"),
+        "excerpt": excerpt,
+        "excerpt_en": translate_text_gtx(desc[:240], "en", "ar") if desc else "",
+        "content": f"<p>{html_lib.escape(excerpt)}</p>" if excerpt else "",
+        "image": img,
+        "link": base["link"],
+        "publisher": base["pub"],
+        "catalog_key": base["catalog_key"],
+        "is_breaking": 1 if any(w in title for w in ["عاجل", "الآن", "انفجار", "غارات", "قرار جمهوري"]) else 0,
+        "published_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
+    }
+
+
+def parse_rss_items(xml_text: str, catalog_key: str, default_pub: str) -> list:
+    base = _parse_rss_base(xml_text, catalog_key, default_pub)
+    if len(base) <= 1:
+        return [_enrich_item(b) for b in base]
+    # v24.7.3: og:image + translation lookups run in parallel, not serially
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        return list(pool.map(_enrich_item, base))
 
 
 def build_seo_readme_and_docs(items: list):
@@ -315,26 +320,33 @@ def ping_google_and_indexnow():
         pass
 
 
+def _fetch_feed(feed):
+    catalog_key, pub_name, feed_url = feed
+    try:
+        return parse_rss_items(http_get(feed_url, timeout=8), catalog_key, pub_name)
+    except Exception:
+        return []
+
+
 def main():
     collected = []
     seen_titles = set()
-    for catalog_key, pub_name, feed_url in FEEDS:
-        try:
-            xml_text = http_get(feed_url, timeout=8)
-            for item in parse_rss_items(xml_text, catalog_key, pub_name):
-                norm = normalized_title_key(item["title"])
-                if norm in seen_titles:
-                    continue
-                seen_titles.add(norm)
-                collected.append(item)
-        except Exception:
-            continue
+    # v24.7.3: all feeds fetched in parallel (was serial: up to ~8x slower)
+    with ThreadPoolExecutor(max_workers=len(FEEDS)) as pool:
+        per_feed = list(pool.map(_fetch_feed, FEEDS))
+    for items in per_feed:
+        for item in items:
+            norm = normalized_title_key(item["title"])
+            if norm in seen_titles:
+                continue
+            seen_titles.add(norm)
+            collected.append(item)
 
     os.makedirs("storage", exist_ok=True)
     feed_payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "site_url": SITE_URL,
-        "version": "24.7.0",
+        "version": "24.7.3",
         "count": len(collected),
         "items": collected[:40],
     }
@@ -355,12 +367,12 @@ def main():
         except Exception as e:
             print("webhook push failed:", e)
 
-    try:
-        build_seo_readme_and_docs(collected)
-    except Exception:
-        pass
-
-    ping_google_and_indexnow()
+    if os.environ.get("GLEAM_SEO_MIRROR") == "1":
+        try:
+            build_seo_readme_and_docs(collected)
+        except Exception:
+            pass
+        ping_google_and_indexnow()
 
 
 if __name__ == "__main__":
