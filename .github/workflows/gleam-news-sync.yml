@@ -1,4 +1,4 @@
-name: GLEAM Yemen Newsroom Cloud Worker & SEO Mirror (GitHub <-> InfinityFree)
+name: GLEAM Yemen News Sync
 
 on:
   schedule:
@@ -15,29 +15,20 @@ concurrency:
 jobs:
   sync-yemen-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 3
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Run GLEAM Yemen Full-Article & Google SEO/AI Indexer Worker
+      - uses: actions/checkout@v4
+      - name: Fetch and filter news (parallel)
         env:
           SITE_URL: ${{ vars.SITE_URL || 'https://gleamnews.wuaze.com' }}
           CRON_KEY: ${{ secrets.CRON_KEY }}
-        run: |
-          python3 scripts/github_news_worker.py
-
-      - name: Commit & Push Updated Feed and SEO Mirror Pages
+        run: python3 scripts/github_news_worker.py
+      - name: Commit updated feed
         run: |
           git config user.name "gleam-news-bot"
           git config user.email "hhmam.2014@gmail.com"
-          git add storage/github_feed.json README.md docs/
+          git add storage/github_feed.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore(news+seo): auto-update Yemen news feed & SEO gateway [skip ci]"
+            git commit -m "chore(news): auto-update Yemen news feed [skip ci]"
             git push
           fi
