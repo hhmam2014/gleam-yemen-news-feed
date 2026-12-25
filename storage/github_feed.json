@@ -1,21 +1,34 @@
 {
-  "generated_at": "2026-12-24T20:02:18.618938+00:00",
+  "generated_at": "2026-12-25T00:04:33.950111+00:00",
   "site_url": "https://gleamnews.wuaze.com",
   "version": "24.7.3",
   "count": 20,
   "items": [
     {
-      "title": "اليمن.. القوات الحكومية تتصدى لهجمات حوثية بتعز وغارات جوية على محافظات عدة",
-      "title_en": "Yemen.. Government forces confront Houthi attacks in Taiz and air strikes on several governorates",
-      "excerpt": "قالت القوات الحكومية اليمنية إنها تصدت لهجمات حوثية في جبهات عدة بتعز، بالتزامن مع غارات جوية استهدفت مواقع وتجمعات للحوثيين في تعز ومحافظات أخرى بينها العاصمة صنعاء.",
-      "excerpt_en": "Yemeni government forces said that they responded to Houthi attacks on several fronts in Taiz, in conjunction with air strikes that targeted Houthi sites and gatherings in Taiz and other governorates, including the capital, Sanaa.",
-      "content": "<p>قالت القوات الحكومية اليمنية إنها تصدت لهجمات حوثية في جبهات عدة بتعز، بالتزامن مع غارات جوية استهدفت مواقع وتجمعات للحوثيين في تعز ومحافظات أخرى بينها العاصمة صنعاء.</p>",
-      "image": "http://www.bing.com/th?id=ONUT.EXVi9cHFnLdH16p7YZ9kfA&pid=News",
-      "link": "https://www.aljazeera.net/news/2026/12/24/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%aa%d8%b5%d8%af%d9%89-%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa",
-      "publisher": "الجزيرة نت",
+      "title": "اليمن: الحصبة تودي بحياة 111 طفلا مع ارتفاع الإصابات إلى أكثر من 19 ألفا خلال 2026",
+      "title_en": "Yemen: Measles kills 111 children, with infections rising to more than 19,000 during 2026",
+      "excerpt": "سجلت وزارة الصحة اليمنية في عدن وفاة 111 طفلا جراء الإصابة بالحصبة خلال عام 2026 في المناطق الخاضعة لسيطرة الحكومة المعترف بها دوليا، فيما تجاوز عدد الإصابات 19 ألفا. وعزت الوزارة تفشي المرض إلى ...",
+      "excerpt_en": "The Yemeni Ministry of Health in Aden recorded the death of 111 children due to measles during the year 2026 in areas under the control of the internationally recognized government, while the number of infections exceeded 19,000. The Ministry attributed the outbreak of the disease to...",
+      "content": "<p>سجلت وزارة الصحة اليمنية في عدن وفاة 111 طفلا جراء الإصابة بالحصبة خلال عام 2026 في المناطق الخاضعة لسيطرة الحكومة المعترف بها دوليا، فيما تجاوز عدد الإصابات 19 ألفا. وعزت الوزارة تفشي المرض إلى ...</p>",
+      "image": "http://www.bing.com/th?id=ONUT.6pXeSeOQxuTfs6So3QceOw&pid=News",
+      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D8%A8%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA-%D8%AA%D9%81%D8%B4%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86",
+      "publisher": "فرانس 24",
       "catalog_key": "ye-discovery-arab-networks",
-      "is_breaking": 1,
-      "published_at": "2026-12-24 20:02:17"
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:33"
+    },
+    {
+      "title": "اليمن: الحوثيون يسيطرون على \"جبل العروس\" أعلى قمة مطلّة على تعز",
+      "title_en": "Yemen: The Houthis control \"Jabal Al-Arous\", the highest peak overlooking Taiz",
+      "excerpt": "في تطور ميداني لافت، أحكمت جماعة الحوثيين قبضتها على قمة \"جبل العروس\"، أعلى المرتفعات الجبلية المطلة على مدينة تعز. هذا التقدم الاستراتيجي لا يضع قلب المدينة تحت مرمى النيران المباشرة فحسب، بل ...",
+      "excerpt_en": "In a remarkable development on the ground, the Houthi group tightened its grip on the summit of “Jabal Al-Arous”, the highest mountainous heights overlooking the city of Taiz. This strategic advance not only puts the heart of the city under direct fire, but...",
+      "content": "<p>في تطور ميداني لافت، أحكمت جماعة الحوثيين قبضتها على قمة &quot;جبل العروس&quot;، أعلى المرتفعات الجبلية المطلة على مدينة تعز. هذا التقدم الاستراتيجي لا يضع قلب المدينة تحت مرمى النيران المباشرة فحسب، بل ...</p>",
+      "image": "http://www.bing.com/th?id=ONUT.Bf1ipruMbt4JGya58-LkyA&pid=News",
+      "link": "https://www.mc-doualiya.com/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D8%B3%D9%8A%D8%B7%D8%B1%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D8%AC%D8%A8%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B3-%D8%A3%D8%B9%D9%84%D9%89-%D9%82%D9%85%D8%A9-%D9%85%D8%B7%D9%84%D9%91%D8%A9-%D8%B9%D9%84%D9%89-%D8%AA%D8%B9%D8%B2",
+      "publisher": "مونت كارلو الدولية",
+      "catalog_key": "ye-discovery-arab-networks",
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:32"
     },
     {
       "title": "اليمن | التحالف يعترض صاروخاً والحوثيون يعلنون المسؤولية عن هجمات",
@@ -28,7 +41,20 @@
       "publisher": "العربي الجديد",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:33"
+    },
+    {
+      "title": "اليمن مباشر.. إدانة دولية لاستهداف الحوثيين ميناء جازان والقوات الحكومية تعلن صد هجمات بتعز",
+      "title_en": "Yemen Live.. International condemnation of the Houthis’ targeting of Jizan port, and government forces announce that attacks in Taiz have been repulsed",
+      "excerpt": "أعلنت القوات الحكومية اليمنية تحييد 298 من عناصر جماعة أنصار الله (الحوثيون)، خلال 1574 عملية استهداف بمختلف جبهات القتال، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة.",
+      "excerpt_en": "The Yemeni government forces announced the neutralization of 298 members of the Ansar Allah group (Houthis), during 1,574 targeting operations on various combat fronts, while the coalition announced the targeting of vital sources of the group in the port of Ras Issa in Hodeidah.",
+      "content": "<p>أعلنت القوات الحكومية اليمنية تحييد 298 من عناصر جماعة أنصار الله (الحوثيون)، خلال 1574 عملية استهداف بمختلف جبهات القتال، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة.</p>",
+      "image": "http://www.bing.com/th?id=ONUT.1RA-zQKk8u7LEOG3NIJUnQ&pid=News",
+      "link": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-%d9%88%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa",
+      "publisher": "الجزيرة نت",
+      "catalog_key": "ye-discovery-arab-networks",
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:33"
     },
     {
       "title": "اليمن مباشر.. طائرات القوات الحكومية تستهدف تجمعات حوثية جنوب تعز",
@@ -41,7 +67,20 @@
       "publisher": "الجزيرة نت",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:33"
+    },
+    {
+      "title": "حين أرسل عبد الناصر الجيش المصري إلى اليمن لمواجهة قوات تدعمها السعودية",
+      "title_en": "When Abdel Nasser sent the Egyptian army to Yemen to confront forces supported by Saudi Arabia",
+      "excerpt": "دعا الرئيس المصري عبد الفتاح السيسي مجلس النواب إلى منحه تفويضاً يتيح التدخل عسكرياً للدفاع عن السعودية في مواجهة هجمات الحوثيين، إذا طلبت ...",
+      "excerpt_en": "Egyptian President Abdel Fattah El-Sisi called on the House of Representatives to grant him a mandate allowing military intervention to defend Saudi Arabia against Houthi attacks, if it requests...",
+      "content": "<p>دعا الرئيس المصري عبد الفتاح السيسي مجلس النواب إلى منحه تفويضاً يتيح التدخل عسكرياً للدفاع عن السعودية في مواجهة هجمات الحوثيين، إذا طلبت ...</p>",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/512b/live/fa1f0560-cc6b-11f1-baeb-8d65d4bcd7ab.jpg",
+      "link": "https://www.bbc.com/arabic/articles/ck1l38q5m815o",
+      "publisher": "BBC",
+      "catalog_key": "ye-discovery-arab-networks",
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:33"
     },
     {
       "title": "اليمن.. منع الشاحنات المتجهة إلى صنعاء عبر الضالع للضغط على الحوثيين",
@@ -54,137 +93,98 @@
       "publisher": "الشرق للأخبار",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:33"
     },
     {
-      "title": "تقدمٌ لقوات الحكومة اليمنية بعد معارك على باب المندب، وأنصار الله تقصف أهدافاً في السعودية",
-      "title_en": "Advancement of Yemeni government forces after battles in Bab al-Mandab, and Ansar Allah bombs targets in Saudi Arabia",
-      "excerpt": "تصاعدت حدّة المواجهات في اليمن، الاثنين، مع إعلان القوات الحكومية المدعومة من السعودية تحقيق تقدم ميداني في محافظة تعز والسيطرة على مدينة ...",
-      "excerpt_en": "The intensity of the confrontations in Yemen escalated on Monday, with Saudi-backed government forces announcing field progress in Taiz Governorate and taking control of the city...",
-      "content": "<p>تصاعدت حدّة المواجهات في اليمن، الاثنين، مع إعلان القوات الحكومية المدعومة من السعودية تحقيق تقدم ميداني في محافظة تعز والسيطرة على مدينة ...</p>",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/f12e/live/dfe6d300-c110-11f1-babe-4199b0e7ccea.jpg",
-      "link": "https://www.bbc.com/arabic/articles/cwvg0742x1mvo",
-      "publisher": "BBC",
-      "catalog_key": "ye-discovery-arab-networks",
-      "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
-    },
-    {
-      "title": "ما دور السعودية والإمارات في اليمن؟",
-      "title_en": "What is the role of Saudi Arabia and the UAE in Yemen?",
-      "excerpt": "بعد اتهامات سعودية مباشرة لأبوظبي \"الشقيقة\" بالوقوف خلف تحركات عسكرية في شرق اليمن، وقرارات تصعيدية غير مسبوقة من الحكومة اليمنية والتحالف ...",
-      "excerpt_en": "After direct Saudi accusations against “brotherly” Abu Dhabi of being behind military movements in eastern Yemen, and unprecedented escalatory decisions by the Yemeni government and the coalition...",
-      "content": "<p>بعد اتهامات سعودية مباشرة لأبوظبي &quot;الشقيقة&quot; بالوقوف خلف تحركات عسكرية في شرق اليمن، وقرارات تصعيدية غير مسبوقة من الحكومة اليمنية والتحالف ...</p>",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/12ee/live/87e8c900-e61f-11f0-ba84-11119e07236b.jpg",
-      "link": "https://www.bbc.com/arabic/articles/cn5l501r46do",
-      "publisher": "BBC",
-      "catalog_key": "ye-discovery-arab-networks",
-      "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:18"
-    },
-    {
-      "title": "اليمن.. 40 غارة جوية تستهدف مواقع الحوثيين في تعز",
-      "title_en": "Yemen.. 40 air strikes targeting Houthi positions in Taiz",
-      "excerpt": "شن الجيش اليمني، 40 غارة جوية على مواقع مليشيات الحوثي في محيط مدينة تعز رداً على محاولات شن هجمات متزامنة في عدة جبهات، وفق \"الحدث\".",
-      "excerpt_en": "The Yemeni army launched 40 air strikes on Houthi militia positions around the city of Taiz in response to attempts to launch simultaneous attacks on several fronts, according to Al-Hadath.",
-      "content": "<p>شن الجيش اليمني، 40 غارة جوية على مواقع مليشيات الحوثي في محيط مدينة تعز رداً على محاولات شن هجمات متزامنة في عدة جبهات، وفق &quot;الحدث&quot;.</p>",
-      "image": "http://www.bing.com/th?id=ONUT.J1bQ6lVVRtnjBIM1X3RjGg&pid=News",
-      "link": "https://www.msn.com/ar-sa/news/other/%D8%A7%D9%84%D9%8A%D9%85%D9%86-40-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%AC%D9%88%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2/ar-AA2joDAz",
-      "publisher": "صحيفة عاجل on MSN",
-      "catalog_key": "ye-discovery-arab-networks",
-      "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:18"
-    },
-    {
-      "title": "بمشاركة أكثر من 140 شاباً وشابة.. اختتام منتديات حوارية بجامعة عدن لتعزيز السلم الأهلي",
-      "title_en": "With the participation of more than 140 young men and women... the conclusion of dialogue forums at the University of Aden to promote civil peace",
-      "excerpt": "عقد مركز المرأة للدراسات النسوية الإنسانية والتنموية بجامعة عدن، أعمال المنتديات الحوارية لتقييم الاحتياجات المجتمعية المتعلقة بالسلم الأهلي والتماسك",
-      "excerpt_en": "The Women’s Center for Feminist Humanitarian and Development Studies at the University of Aden held dialogue forums to assess societal needs related to civil peace and cohesion.",
-      "content": "<p>عقد مركز المرأة للدراسات النسوية الإنسانية والتنموية بجامعة عدن، أعمال المنتديات الحوارية لتقييم الاحتياجات المجتمعية المتعلقة بالسلم الأهلي والتماسك</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/abf03023-b9e5-40e0-8e21-d9695eaf4af1.jpg",
-      "link": "https://www.adngad.net/news/910541",
+      "title": "معارك ضارية في جبل صبر.. قصف حوثي يستهدف منازل المدنيين ويوقع شهيدة وابنتها وخمسة جرحى",
+      "title_en": "Fierce battles in Jabal Sabr.. Houthi bombing targets civilian homes and leaves a martyr, her daughter, and five wounded",
+      "excerpt": "تدور معارك عنيفة منذ ساعات العصر وحتى الآن على الحدود الفاصلة بين مديرية مشرعة وحدنان وعزلة صبر الموادم بمحافظة تعز، في ظل تصاعد حدة المواجهات واتساع",
+      "excerpt_en": "Violent battles have been taking place since the afternoon hours until now on the border separating the Mashra’a and Hadnan district and the Sabr al-Mawadim district in Taiz Governorate, in light of the escalation of the intensity of the confrontations and the expansion of",
+      "content": "<p>تدور معارك عنيفة منذ ساعات العصر وحتى الآن على الحدود الفاصلة بين مديرية مشرعة وحدنان وعزلة صبر الموادم بمحافظة تعز، في ظل تصاعد حدة المواجهات واتساع</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/09dd68c4-666a-4fb8-8d3e-fdbbb16d12e0.jpg",
+      "link": "https://www.adngad.net/news/910571",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:16"
+      "published_at": "2026-12-25 00:04:33"
     },
     {
-      "title": "بتوجيهات محافظ لحج.. جوبح يبحث مع رئيس لجنة الطوارئ تنسيق إغاثة مهجّري المضاربة ورأس العارة",
-      "title_en": "Under the directives of the Governor of Lahj.. Jobah discusses with the Chairman of the Emergency Committee coordination of relief for the displaced people of Mudaraba and Ras Al-Ara",
-      "excerpt": "التقى مدير عام مديرية المضاربة ورأس العارة مراد جوبح برئيس لجنة الطوارئ الإنسانية بمحافظة لحج صائب عبدالعزيز مدير عام مكتب الشؤون الاجتماعية والعمل. و",
-      "excerpt_en": "The Director General of the Directorate of Mudaraba and Ras Al Ara, Murad Jobah, met with the Chairman of the Humanitarian Emergency Committee in Lahj Governorate, Saeb Abdulaziz, Director General of the Office of Social Affairs and Labor. and",
-      "content": "<p>التقى مدير عام مديرية المضاربة ورأس العارة مراد جوبح برئيس لجنة الطوارئ الإنسانية بمحافظة لحج صائب عبدالعزيز مدير عام مكتب الشؤون الاجتماعية والعمل. و</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/32e51561-48e2-482b-ab68-27f406d41c24.jpg",
-      "link": "https://www.adngad.net/news/910540",
+      "title": "اتحاد نقابات عمال عدن يدعو إلى مساندة المحافظ عبدالرحمن  وتوحيد الجهود لخدمة المدينة",
+      "title_en": "The Federation of Aden Trade Unions calls for supporting Governor Abdul Rahman and unifying efforts to serve the city",
+      "excerpt": "دعا الاتحاد العام لنقابات عمال العاصمة عدن، كافة النقابات العمالية والمهنية وأبناء المحافظة، إلى الوقوف صفاً واحداً إلى جانب وزير الدولة، محافظ العاصم",
+      "excerpt_en": "The General Federation of Trade Unions in the capital, Aden, called on all trade and professional unions and people of the governorate to stand united alongside the Minister of State, Governor of the capital.",
+      "content": "<p>دعا الاتحاد العام لنقابات عمال العاصمة عدن، كافة النقابات العمالية والمهنية وأبناء المحافظة، إلى الوقوف صفاً واحداً إلى جانب وزير الدولة، محافظ العاصم</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/8d2f2231-b6c9-41f2-85b3-d14d532c4ebd.jpg",
+      "link": "https://www.adngad.net/news/910570",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:18"
+      "published_at": "2026-12-25 00:04:33"
     },
     {
-      "title": "طوارئ لحج تدشّن تنفيذ خطة المربعات السكنية بتوزيع 300 سلة غذائية لمهجّري صبر",
-      "title_en": "Lahj Emergency launches the implementation of the residential areas plan by distributing 300 food baskets to the displaced of Sabar",
-      "excerpt": "بتوجيهات ومتابعة من محافظ محافظة لحج الأستاذ مراد الحالمي وقيادة السلطة المحلية في المحافظة دشّنت لجنة الطوارئ الإنسانية بمحافظة لحج اليوم، تنفيذ خطة",
-      "excerpt_en": "Under the guidance and follow-up of the Governor of Lahj Governorate, Mr. Murad Al-Halmi, and the leadership of the local authority in the governorate, the Humanitarian Emergency Committee in Lahj Governorate today launched the implementation of a plan",
-      "content": "<p>بتوجيهات ومتابعة من محافظ محافظة لحج الأستاذ مراد الحالمي وقيادة السلطة المحلية في المحافظة دشّنت لجنة الطوارئ الإنسانية بمحافظة لحج اليوم، تنفيذ خطة</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/8363cc7d-7e31-4d40-a93c-133c0bfa4051.jpg",
-      "link": "https://www.adngad.net/news/910539",
+      "title": "اشتعال جبهة حيفان.. معارك عنيفة تدور في هذه الأثناء بتعز",
+      "title_en": "The Haifan front ignites. Violent battles are taking place in Taiz at the present time",
+      "excerpt": "اشتعلت المواجهات العسكرية بصورة عنيفة في جبهة حيفان جنوب محافظة تعز، حيث تدور في هذه الأثناء اشتباكات بين القوات المسلحة ومليشيا الحوثي الإرهابية، وسط",
+      "excerpt_en": "Military confrontations erupted violently on the Haifan front, south of Taiz Governorate, where clashes are currently taking place between the armed forces and the terrorist Houthi militia, amid...",
+      "content": "<p>اشتعلت المواجهات العسكرية بصورة عنيفة في جبهة حيفان جنوب محافظة تعز، حيث تدور في هذه الأثناء اشتباكات بين القوات المسلحة ومليشيا الحوثي الإرهابية، وسط</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/596ce641-b137-422a-a4a9-85efe3e1e014.jpg",
+      "link": "https://www.adngad.net/news/910569",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:33"
     },
     {
-      "title": "عدن تصدح بالتضامن مع تعز و الصبيحة.. «لا للحصار ولا للغزو.. إرادة الشعوب لا تهزم بالسلاح»",
-      "title_en": "Aden shouts in solidarity with Taiz and Al-Sabiha... “No to siege, no to invasion... The will of the people cannot be defeated by weapons.”",
-      "excerpt": "شهدت العاصمة عدن فعالية تضامنية نظمها التحالف الوطني الجنوبي، بقيادة الشيخ هاني اليزيدي، تحت شعار «تعز و الصبيحة خط أحمر»، للتعبير عن التضامن مع أبناء",
-      "excerpt_en": "The capital, Aden, witnessed a solidarity event organized by the Southern National Alliance, led by Sheikh Hani Al-Yazidi, under the slogan “Taiz and Al-Sabiha is a red line,” to express solidarity with the people of",
-      "content": "<p>شهدت العاصمة عدن فعالية تضامنية نظمها التحالف الوطني الجنوبي، بقيادة الشيخ هاني اليزيدي، تحت شعار «تعز و الصبيحة خط أحمر»، للتعبير عن التضامن مع أبناء</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/08ef3aed-c92b-415f-b084-d6b456abdd21.jpg",
-      "link": "https://www.adngad.net/news/910538",
+      "title": "بيان صادر عن اللجنة الاهلية لكهرباء احور الخميس 24 ديسمبر 2026م",
+      "title_en": "A statement issued by the National Committee for Ahwar Electricity, Thursday, December 24, 2026 AD",
+      "excerpt": "بعد تنصّل السلطة المحلية بمحافظة أبين من الاتفاقات والتفاهمات التي جرت بيننا وبينهم يوم الاحد الموافق 20 ديسمبر، فوجئنا اليوم بصورة حجر الأساس للمشروع",
+      "excerpt_en": "After the local authority in Abyan Governorate disavowed the agreements and understandings that took place between us and them on Sunday, December 20, we were surprised today with a picture of the foundation stone of the project.",
+      "content": "<p>بعد تنصّل السلطة المحلية بمحافظة أبين من الاتفاقات والتفاهمات التي جرت بيننا وبينهم يوم الاحد الموافق 20 ديسمبر، فوجئنا اليوم بصورة حجر الأساس للمشروع</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/966364cd-9603-4eba-a538-ee055fb0869b.jpg",
+      "link": "https://www.adngad.net/news/910568",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:32"
     },
     {
-      "title": "مدير حماية البيئة بأبين: مصنع الوحدة للأسمنت بباتيس منشأة صناعية حديثة بمواصفات عالمية.. وانبعاثاته أقل من الحدود المسموح بها",
-      "title_en": "Director of Environmental Protection in Abyan: Al-Wahda Cement Factory in Bates is a modern industrial facility with international standards... and its emissions are less than the permissible limits.",
-      "excerpt": "أكد المدير العام للهيئة العامة لحماية البيئة بمحافظة أبين، المهندس ناصر الصاعدي، أن مصنع الوحدة لصناعة الأسمنت بمنطقة باتيس بمديرية خنفر يُعد من المنش",
-      "excerpt_en": "The Director General of the Public Authority for Environmental Protection in Abyan Governorate, Engineer Nasser Al-Saadi, confirmed that the Al-Wahda Cement Factory in the Bates area of ​​Khanfar District is considered one of the facilities",
-      "content": "<p>أكد المدير العام للهيئة العامة لحماية البيئة بمحافظة أبين، المهندس ناصر الصاعدي، أن مصنع الوحدة لصناعة الأسمنت بمنطقة باتيس بمديرية خنفر يُعد من المنش</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/116a4fed-9316-4146-b3f0-8617f437fa6d.jpg",
-      "link": "https://www.adngad.net/news/910537",
+      "title": "اتحاد نقابات عمال عدن يدعو إلى مساندة المحافظ عبدالرحمن شيخ وتوحيد الجهود لخدمة المدينة",
+      "title_en": "The Federation of Aden Trade Unions calls for supporting Governor Abdul Rahman Sheikh and unifying efforts to serve the city",
+      "excerpt": "دعا الاتحاد العام لنقابات عمال العاصمة عدن، كافة النقابات العمالية والمهنية وأبناء المحافظة، إلى الوقوف صفاً واحداً إلى جانب وزير الدولة، محافظ العاصم",
+      "excerpt_en": "The General Federation of Trade Unions in the capital, Aden, called on all trade and professional unions and people of the governorate to stand united alongside the Minister of State, Governor of the capital.",
+      "content": "<p>دعا الاتحاد العام لنقابات عمال العاصمة عدن، كافة النقابات العمالية والمهنية وأبناء المحافظة، إلى الوقوف صفاً واحداً إلى جانب وزير الدولة، محافظ العاصم</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/b80e4fd6-e23d-4ace-bb41-274e9ee2835e.jpg",
+      "link": "https://www.adngad.net/news/910567",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:18"
+      "published_at": "2026-12-25 00:04:32"
     },
     {
-      "title": "مدير عام حصوين يبحث مع وفد الصندوق الاجتماعي للتنمية احتياجات قطاعي المياه والتعليم",
-      "title_en": "Director General of Huswain discusses with the delegation of the Social Fund for Development the needs of the water and education sectors",
-      "excerpt": "بحث مدير عام مديرية حصوين الشيخ ياسر عبدالله الأسد، أمس الأربعاء، مع وفد الصندوق الاجتماعي للتنمية – فرع المكلا، برئاسة المهندس صلاح الأمير ضابط مشاري",
-      "excerpt_en": "Yesterday, Wednesday, the Director General of Huswain District, Sheikh Yasser Abdullah Al-Assad, discussed with a delegation of the Social Fund for Development - Mukalla Branch, headed by Engineer Salah Al-Amir, Officer Mishari.",
-      "content": "<p>بحث مدير عام مديرية حصوين الشيخ ياسر عبدالله الأسد، أمس الأربعاء، مع وفد الصندوق الاجتماعي للتنمية – فرع المكلا، برئاسة المهندس صلاح الأمير ضابط مشاري</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/d4c8e095-215c-4098-87e9-cc6682c762bb.jpg",
-      "link": "https://www.adngad.net/news/910536",
+      "title": "وزير التربية والتعليم ( العبادي) يفتتح المقر الجديد للإدارة العامة التنفيذية لمطابع الكتاب المدرسي بالعاصمة عدن",
+      "title_en": "The Minister of Education (Al-Abadi) inaugurates the new headquarters of the Executive General Administration of School Book Printing Presses in the capital, Aden",
+      "excerpt": "افتتح معالي وزير التربية والتعليم الأستاذ الدكتور عادل عبدالمجيد العبادي، بالعاصمة المؤقتة عدن، المقر الجديد للإدارة العامة التنفيذية لمطابع الكتاب ال",
+      "excerpt_en": "His Excellency the Minister of Education, Professor Dr. Adel Abdul Majeed Al-Abadi, inaugurated, in the temporary capital, Aden, the new headquarters of the Executive General Administration of the Book Printing Press.",
+      "content": "<p>افتتح معالي وزير التربية والتعليم الأستاذ الدكتور عادل عبدالمجيد العبادي، بالعاصمة المؤقتة عدن، المقر الجديد للإدارة العامة التنفيذية لمطابع الكتاب ال</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/47e85ad2-5328-468c-970b-7c76f8bd951c.jpg",
+      "link": "https://www.adngad.net/news/910566",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:32"
     },
     {
-      "title": "استهداف قوة عسكرية بعبوات ناسفة في شبوة",
-      "title_en": "Targeting a military force with explosive devices in Shabwa",
-      "excerpt": "استُهدفت مساء اليوم قوة عسكرية بثلاث عبوات ناسفة في منطقة جول لماطر بمديرية الروضة بمحافظة شبوة. وقالت مصادر محلية لصحيفة �عدن الغد� إن الانفجارات أسف",
-      "excerpt_en": "This evening, a military force was targeted with three explosive devices in the Gul Lamatir area of ​​Al Rawda District in Shabwa Governorate. Local sources told Aden Al-Ghad newspaper that the explosions were regrettable",
-      "content": "<p>استُهدفت مساء اليوم قوة عسكرية بثلاث عبوات ناسفة في منطقة جول لماطر بمديرية الروضة بمحافظة شبوة. وقالت مصادر محلية لصحيفة �عدن الغد� إن الانفجارات أسف</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/13c6e155-2533-4a2a-aa54-749bd750d618.jpg",
-      "link": "https://www.adngad.net/news/910535",
+      "title": "اشتباكات عنيفة تشتعل في جبل صبر.. القوات المسلحة وأبناء مشرعة وحدنان يتصدون لتحركات الحوثيين",
+      "title_en": "Violent clashes erupt in Jabal Sabar.. The armed forces and the sons of Mashra’a and Hadnan confront the Houthi movements",
+      "excerpt": "تجددت المواجهات العسكرية في المناطق الشرقية من مديرية مشرعة وحدنان بجبل صبر، جنوب شرقي مدينة تعز، بين القوات المسلحة مسنودة بأبناء المنطقة، ومليشيا ال",
+      "excerpt_en": "Military confrontations renewed in the eastern regions of Mashra'a and Hadnan district in Jabal Sabr, southeast of the city of Taiz, between the armed forces, supported by the people of the region, and the militia of...",
+      "content": "<p>تجددت المواجهات العسكرية في المناطق الشرقية من مديرية مشرعة وحدنان بجبل صبر، جنوب شرقي مدينة تعز، بين القوات المسلحة مسنودة بأبناء المنطقة، ومليشيا ال</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/24/082964f2-bc9c-46a1-818a-f344bc6282dd.jpg",
+      "link": "https://www.adngad.net/news/910565",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:32"
     },
     {
       "title": "رئيس مجلس القيادة يكرم محور تعز والمقاومة الشعبية والأجهزة الامنية والشهداء والجرحى بأوسمة الشجاعة وجرحى الحرب",
@@ -197,7 +197,7 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:32"
     },
     {
       "title": "رئيس مجلس القيادة: العلاقات اليمنية المصرية إرث تاريخي عريق وشراكة ممتدة في الدفاع عن النظام الجمهوري والأمن القومي العربي",
@@ -210,7 +210,46 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:32"
+    },
+    {
+      "title": "اليمن يدين التفجير الذي استهدف حاجزاً أمنياً في حي المزة بدمشق",
+      "title_en": "Yemen condemns the bombing that targeted a security checkpoint in the Mezzeh neighborhood in Damascus",
+      "excerpt": "",
+      "excerpt_en": "",
+      "content": "",
+      "image": "http://www.sabanew.net/upload/thumbs/179814507975247217.jpeg",
+      "link": "http://www.sabanew.net/viewstory/158354",
+      "publisher": "وكالة الأنباء اليمنية سبأ",
+      "catalog_key": "ye-sabanew",
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:32"
+    },
+    {
+      "title": "إصابة 8 مدنيين بينهم أطفال ونساء بقصف وقنص للمليشيات الحوثية في تعز",
+      "title_en": "8 civilians, including children and women, were injured by Houthi militia shelling and sniper attacks in Taiz",
+      "excerpt": "",
+      "excerpt_en": "",
+      "content": "",
+      "image": "http://www.sabanew.net/upload/thumbs/179814430437835276.jpeg",
+      "link": "http://www.sabanew.net/viewstory/158352",
+      "publisher": "وكالة الأنباء اليمنية سبأ",
+      "catalog_key": "ye-sabanew",
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:32"
+    },
+    {
+      "title": "مسيرة جماهيرية حاشدة في عدن لمساندة تعز والصبيحة والتنديد باعتداءات مليشيا الحوثي الإرهابية",
+      "title_en": "A massive public march in Aden to support Taiz and Al-Sabiha and to denounce the attacks of the terrorist Houthi militia.",
+      "excerpt": "",
+      "excerpt_en": "",
+      "content": "",
+      "image": "http://www.sabanew.net/upload/thumbs/179814406934721434.jpeg",
+      "link": "http://www.sabanew.net/viewstory/158351",
+      "publisher": "وكالة الأنباء اليمنية سبأ",
+      "catalog_key": "ye-sabanew",
+      "is_breaking": 0,
+      "published_at": "2026-12-25 00:04:32"
     },
     {
       "title": "وزيرة الخارجية تبحث مع نائب رئيس مجلس الاتحاد الروسي تعزيز التعاون البرلماني",
@@ -223,46 +262,7 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
-    },
-    {
-      "title": "مجلس إدارة مؤسسة ضمان الودائع يناقش تطوير الأداء المؤسسي وتعزيز منظومة الحوكمة",
-      "title_en": "The Board of Directors of the Deposit Insurance Corporation discusses developing institutional performance and enhancing the governance system",
-      "excerpt": "",
-      "excerpt_en": "",
-      "content": "",
-      "image": "http://www.sabanew.net/upload/thumbs/179813036768829513.jpeg",
-      "link": "http://www.sabanew.net/viewstory/158346",
-      "publisher": "وكالة الأنباء اليمنية سبأ",
-      "catalog_key": "ye-sabanew",
-      "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
-    },
-    {
-      "title": "على أرصفة الانتظار.. كيف يقاوم عمال الحديدة أيامهم القاسية؟",
-      "title_en": "On the waiting sidewalks... How do Hodeidah workers resist their harsh days?",
-      "excerpt": "تزداد معاناة عمال الأجر اليومي في الحديدة، من عمال البناء والكسارات إلى عمال الميناء، مع تراجع فرص العمل وتآكل الأجور بفعل الصراع، وغياب الحماية الاجتماعية، وتزايد أعباء المعيشة.",
-      "excerpt_en": "The suffering of daily wage workers in Hodeidah, from construction and crusher workers to port workers, is increasing, with the decline in job opportunities and the erosion of wages due to the conflict, the absence of social protection, and the increasing burden of living.",
-      "content": "<p>تزداد معاناة عمال الأجر اليومي في الحديدة، من عمال البناء والكسارات إلى عمال الميناء، مع تراجع فرص العمل وتآكل الأجور بفعل الصراع، وغياب الحماية الاجتماعية، وتزايد أعباء المعيشة.</p>",
-      "image": "http://www.bing.com/th?id=ONUT.yRVJ6KlnJW0FeBaAOsB7Ng&pid=News",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/24/%d8%b9%d9%84%d9%89-%d8%a3%d8%b1%d8%b5%d9%81%d8%a9-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%b8%d8%a7%d8%b1-%d9%83%d9%8a%d9%81-%d9%8a%d9%82%d8%a7%d9%88%d9%85-%d8%b9%d9%85%d8%a7%d9%84",
-      "publisher": "الجزيرة نت",
-      "catalog_key": "ye-discovery-economy",
-      "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
-    },
-    {
-      "title": "السعودية تضخ 224 مليون ريال في الموازنة اليمنية لدعم صرف الرواتب",
-      "title_en": "Saudi Arabia pumps 224 million riyals into the Yemeni budget to support the disbursement of salaries",
-      "excerpt": "تفاصيل تقديم السعودية دفعة جديدة بأكثر من 224 مليون ريال لدعم الموازنة اليمنية والرواتب عبر البرنامج السعودي لتنمية وإعمار اليمن وإجمالي الدعم منذ 2012 حتى 2026.",
-      "excerpt_en": "Details of Saudi Arabia providing a new payment of more than 224 million riyals to support the Yemeni budget and salaries through the Saudi Program for the Development and Reconstruction of Yemen and the total support from 2012 to 2026.",
-      "content": "<p>تفاصيل تقديم السعودية دفعة جديدة بأكثر من 224 مليون ريال لدعم الموازنة اليمنية والرواتب عبر البرنامج السعودي لتنمية وإعمار اليمن وإجمالي الدعم منذ 2012 حتى 2026.</p>",
-      "image": "http://www.bing.com/th?id=ONUT.V3RBU6jCxEBBn5AIYXnNGA&pid=News",
-      "link": "https://elaph.com/Web/Economics/2026/12/1613548.html",
-      "publisher": "إيلاف",
-      "catalog_key": "ye-discovery-economy",
-      "is_breaking": 0,
-      "published_at": "2026-12-24 20:02:17"
+      "published_at": "2026-12-25 00:04:32"
     }
   ]
 }
