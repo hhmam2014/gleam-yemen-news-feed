@@ -6,79 +6,164 @@
 <title>جليم أخبار اليمن</title>
 <meta name="description" content="جليم أخبار اليمن — آخر أخبار اليمن لحظة بلحظة">
 <style>
-:root{--navy:#0b192c;--navy2:#0f2440;--red:#c8102e;--blue:#168fe0;--ink:#0f172a;--mut:#64748b;--bg:#f4f6fa;--card:#fff;--line:#e2e8f0}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}
-a{color:inherit;text-decoration:none}
-.top{background:var(--navy);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px rgba(0,0,0,.25)}
-.logo{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#0874b6);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800;flex:none}
-.top h1{font-size:22px;line-height:1.2}
-.top small{color:#bcd3ea;font-size:12px}
-.live{margin-inline-start:auto;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;display:flex;gap:6px;align-items:center}
-.live i{width:8px;height:8px;border-radius:50%;background:#fff;animation:p 1.2s infinite}
-@keyframes p{50%{opacity:.25}}
-.ticker{background:var(--red);color:#fff;padding:8px 16px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.wrap{max-width:1180px;margin:0 auto;padding:18px 14px 40px}
-.hero{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 4px 20px rgba(11,25,44,.10);margin-bottom:20px}
-.hero img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--navy2)}
-.hero .pad{padding:18px}
-.badge{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:10px}
-.hero h2{font-size:clamp(20px,4vw,32px);line-height:1.5;margin-bottom:10px}
-.hero p{color:#334155;line-height:1.9;font-size:16px}
-.meta{color:var(--mut);font-size:13px;margin-top:12px;display:flex;gap:14px;flex-wrap:wrap}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px rgba(11,25,44,.06);display:flex;flex-direction:column}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--navy2)}
-.card .pad{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:17px;line-height:1.6}
-.card p{color:#475569;font-size:14px;line-height:1.8;flex:1}
-.src{color:var(--blue);font-weight:700;font-size:13px}
-footer{background:var(--navy);color:#bcd3ea;text-align:center;padding:22px 14px;font-size:14px;line-height:2}
-footer b{color:#fff}
-.note{background:#fff7e6;border:1px solid #f2d492;color:#7a5b00;border-radius:12px;padding:10px 14px;font-size:14px;margin-bottom:16px}
-@media(max-width:560px){.top h1{font-size:18px}.hero img{aspect-ratio:16/10}}
+:root{--ink:#101827;--navy:#0b1220;--navy2:#121e33;--red:#d71920;--red-dark:#a50f15;--paper:#f4f1eb;--line:#ded9d0;--muted:#697386;--shadow:0 14px 42px rgba(15,23,42,.1);--container:1220px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.container{width:min(calc(100% - 32px),var(--container));margin-inline:auto}
+.topline{background:var(--navy);color:#aab5c7;font-size:12px}
+.topline-inner{height:34px;display:flex;align-items:center;justify-content:space-between}
+.live-dot{display:flex;gap:7px;align-items:center}
+.live-dot i,.breaking-label i{width:7px;height:7px;border-radius:50%;background:#ff3b41;box-shadow:0 0 0 5px rgba(255,59,65,.15);animation:pulse 1.7s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,59,65,0)}}
+.site-header{background:rgba(255,255,255,.96);position:sticky;top:0;z-index:50;box-shadow:0 1px 0 rgba(15,23,42,.09);backdrop-filter:blur(16px)}
+.brand-row{height:88px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:48px;height:48px;background:var(--red);color:#fff;display:grid;place-items:center;border-radius:14px;font-size:29px;line-height:1;font-weight:900;box-shadow:0 9px 20px rgba(215,25,32,.26)}
+.brand b{font-size:25px;display:block;line-height:1.05}
+.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.6px;margin-top:5px}
+.main-nav{border-top:1px solid #ece8e2}
+.nav-scroll{height:49px;display:flex;align-items:center;gap:27px;white-space:nowrap;overflow:auto;scrollbar-width:none;font-size:14px;font-weight:700}
+.nav-scroll::-webkit-scrollbar{display:none}
+.nav-scroll a:hover{color:var(--red)}
+.urgent-link{color:var(--red)!important}
+.breaking-strip{background:var(--navy);color:#fff}
+.breaking-inner{height:54px;display:flex;align-items:center;gap:18px}
+.breaking-label{background:var(--red);height:54px;display:flex;align-items:center;gap:8px;padding-inline:17px;font-weight:900;flex:none}
+.ticker{overflow:hidden;flex:1;white-space:nowrap;text-overflow:ellipsis;font-size:14px}
+.hero-section{padding:45px 0 35px}
+.section-kicker{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.section-kicker span{font-size:13px;color:var(--red);font-weight:900}
+.section-kicker small{color:var(--muted)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(310px,.82fr);gap:18px}
+.lead-story{border-radius:25px;overflow:hidden;background:var(--navy);box-shadow:var(--shadow);position:relative;min-height:480px}
+.lead-story>img{position:absolute;width:100%;height:100%;object-fit:cover}
+.media-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,10,20,.06) 16%,rgba(4,10,20,.93) 100%)}
+.lead-content{position:absolute;right:0;left:0;bottom:0;color:#fff;padding:42px}
+.category-pill{display:inline-block;background:var(--red);padding:5px 12px;border-radius:999px;font-size:12px;font-weight:800}
+.lead-content h1{font-size:clamp(26px,3.4vw,44px);line-height:1.27;margin:13px 0 10px}
+.lead-content p{color:#dbe3ef;font-size:16px;margin:0 0 14px}
+.story-meta{display:flex;gap:11px;align-items:center;color:#cbd5e1;font-size:12px}
+.side-stories{display:grid;gap:9px}
+.side-story{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e6e1da}
+.side-story a{display:grid;grid-template-columns:130px 1fr;height:100%}
+.side-story img{width:100%;height:100%;object-fit:cover;min-height:96px}
+.side-story div{padding:14px}
+.mini-category{font-size:11px;font-weight:900;color:var(--red)}
+.side-story h2{font-size:15px;line-height:1.5;margin:4px 0 8px}
+.side-story time{font-size:11px;color:var(--muted)}
+.governorates-bar{background:#fff;border-block:1px solid var(--line);padding:14px 0}
+.governorates-inner{display:flex;align-items:center;gap:12px;overflow:auto;white-space:nowrap;scrollbar-width:none}
+.gov-label{font-weight:900;font-size:14px}
+.gov-chip{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;background:var(--paper)}
+.gov-chip.is-all{background:var(--red);color:#fff;border-color:var(--red)}
+.latest-section{padding:48px 0 58px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:20px}
+.section-heading h2{font-size:30px;margin:2px 0;line-height:1.2}
+.eyebrow{color:var(--red);font-size:11px;font-weight:900;letter-spacing:.7px}
+.news-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.news-card{background:#fff;border:1px solid #e5e0d8;border-radius:17px;overflow:hidden}
+.card-image{position:relative;display:block;aspect-ratio:1.45;overflow:hidden;background:#18243a}
+.card-image img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:16px}
+.card-body h3{font-size:17px;line-height:1.55;margin:4px 0 8px}
+.card-body p{font-size:13px;color:var(--muted);margin:0 0 13px}
+.card-meta{font-size:11px;color:var(--muted);display:flex;gap:10px}
+.site-footer{background:#080e19;color:#aab5c7;padding:45px 0 24px}
+.footer-brand{color:#fff;display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:25px;padding-top:18px;font-size:11px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.news-grid{grid-template-columns:repeat(2,1fr)}.lead-story{min-height:380px}.lead-content{padding:24px}}
+@media(max-width:560px){.news-grid{grid-template-columns:1fr}.brand b{font-size:20px}.brand-row{height:72px}}
 </style>
 </head>
 <body>
-<header class="top">
-  <div class="logo">ج</div>
-  <div><h1>جليم أخبار اليمن</h1><small>آخر أخبار اليمن لحظة بلحظة</small></div>
-  <div class="live"><i></i>مباشر</div>
+<div class="topline"><div class="container topline-inner">
+  <span class="live-dot"><i></i> تغطية مباشرة لأخبار اليمن</span>
+  <span id="today"></span>
+</div></div>
+<header class="site-header">
+  <div class="container brand-row">
+    <a class="brand" href="#"><span class="brand-mark">ج</span>
+      <span><b>جليم أخبار اليمن</b><small>GLEAM YEMEN NEWS</small></span></a>
+  </div>
+  <nav class="main-nav"><div class="container nav-scroll">
+    <a class="urgent-link" href="#latest">عاجل</a><a href="#latest">اليمن</a><a href="#latest">تعز</a>
+    <a href="#latest">عدن</a><a href="#latest">مأرب</a><a href="#latest">صنعاء</a>
+    <a href="#latest">الحديدة</a><a href="#latest">حضرموت</a><a href="#latest">الاقتصاد</a><a href="#latest">الرياضة</a>
+  </div></nav>
 </header>
-<div class="ticker" id="ticker">جارٍ تحميل آخر الأخبار…</div>
-<main class="wrap">
-  <div class="note">صفحة مؤقتة بنفس تصميم الموقع أثناء صيانة الاستضافة — الأخبار تُحدَّث تلقائيًا من خلاصة جليم على GitHub.</div>
-  <section class="hero" id="hero"></section>
-  <section class="grid" id="grid"></section>
-</main>
-<footer><b>جليم أخبار اليمن</b> — من جليم للخدمات الرقمية<br>gleam.ai2025@gmail.com · واتساب +967773687277</footer>
+<section class="breaking-strip"><div class="container breaking-inner">
+  <span class="breaking-label"><i></i> عاجل</span>
+  <div class="ticker" id="ticker">جارٍ تحميل آخر الأخبار…</div>
+</div></section>
+
+<section class="hero-section"><div class="container">
+  <div class="section-kicker"><span>تغطية رئيسية</span><small id="updated"></small></div>
+  <div class="hero-grid">
+    <article class="lead-story" id="hero"></article>
+    <div class="side-stories" id="side"></div>
+  </div>
+</div></section>
+
+<section class="governorates-bar"><div class="container governorates-inner">
+  <span class="gov-label">📍 المحافظات:</span>
+  <a class="gov-chip is-all" href="#latest">كل اليمن</a>
+  <a class="gov-chip" href="#latest">تعز</a><a class="gov-chip" href="#latest">عدن</a>
+  <a class="gov-chip" href="#latest">مأرب</a><a class="gov-chip" href="#latest">صنعاء</a>
+  <a class="gov-chip" href="#latest">الحديدة</a><a class="gov-chip" href="#latest">حضرموت</a>
+  <a class="gov-chip" href="#latest">شبوة</a><a class="gov-chip" href="#latest">أبين</a>
+  <a class="gov-chip" href="#latest">لحج</a><a class="gov-chip" href="#latest">إب</a>
+</div></section>
+
+<section class="latest-section" id="latest"><div class="container">
+  <div class="section-heading"><div>
+    <span class="eyebrow">تغطية مصورة ومتجددة</span><h2>آخر الأخبار</h2>
+  </div></div>
+  <div class="news-grid" id="grid"></div>
+</div></section>
+
+<footer class="site-footer"><div class="container">
+  <div class="footer-brand"><span class="brand-mark">ج</span><b>جليم أخبار اليمن</b></div>
+  <p>من جليم للخدمات الرقمية — gleam.ai2025@gmail.com · واتساب +967773687277</p>
+  <div class="copyright">صفحة مؤقتة أثناء صيانة الاستضافة، تُحدَّث من خلاصة جليم على GitHub.</div>
+</div></footer>
+
 <script>
 const FEED='https://raw.githubusercontent.com/hhmam2014/gleam-yemen-news-feed/main/storage/github_feed.json';
 const FALLBACK=[{"title": "اليمن مباشر.. إدانة دولية لاستهداف الحوثيين ميناء جازان والقوات الحكومية تعلن صد هجمات بتعز", "excerpt": "أعلنت القوات الحكومية اليمنية تحييد 298 من عناصر جماعة أنصار الله (الحوثيون)، خلال 1574 عملية استهداف بمختلف جبهات القتال، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة.", "image": "http://www.bing.com/th?id=ONUT.1RA-zQKk8u7LEOG3NIJUnQ&pid=News", "link": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-%d9%88%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa", "publisher": "الجزيرة نت", "published_at": "2026-12-28 20:26:50", "category": ""}, {"title": "اليمن مباشر.. التحالف يتوعّد بالرد على الاعتداءات الحوثية وتصعيد عسكري في تعز", "excerpt": "أعلنت القوات الحكومية تنفيذ 1353 عملية استهداف ضد الحوثيين، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة، وتدمير صاروخ كروز ومسيّرة للحوثيين باتجاه منطقة الرياض.", "image": "http://www.bing.com/th?id=ONUT.JGRn7SRU7UCPV8XndP0kHg&pid=News", "link": "https://www.aljazeera.net/news/liveblog/2026/12/20/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%af%d9%88%d9%8a-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa", "publisher": "الجزيرة نت", "published_at": "2026-12-28 20:26:53", "category": ""}, {"title": "لم يكن المطلوب تغيير النظام في اليمن.. بل تفكيك الدولة", "excerpt": "قبل أن تُشن الحرب على اليمن عام 2015م، كانت الأرضية قد هُيئت، والمسرح قد أُعدّ، والمبررات قد جرى توفيرها، وكان الهدف يتجاوز تغيير النظام إلى إعادة اليمن إلى ما قبل الدولة. فقد جرى استدراج أحد المكونات ...", "image": "", "link": "https://www.almethaq.net/news/news-69899.htm", "publisher": "الميثاق نت", "published_at": "2026-12-28 20:26:56", "category": ""}, {"title": "حين أرسل عبد الناصر الجيش المصري إلى اليمن لمواجهة قوات تدعمها السعودية", "excerpt": "دعا الرئيس المصري عبد الفتاح السيسي مجلس النواب إلى منحه تفويضاً يتيح التدخل عسكرياً للدفاع عن السعودية في مواجهة هجمات الحوثيين، إذا طلبت ...", "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/512b/live/fa1f0560-cc6b-11f1-baeb-8d65d4bcd7ab.jpg", "link": "https://www.bbc.com/arabic/articles/ck1l38q5m815o", "publisher": "BBC", "published_at": "2026-12-28 20:26:59", "category": ""}, {"title": "اليمن: الحصبة تودي بحياة 111 طفلا مع ارتفاع الإصابات إلى أكثر من 19 ألفا خلال 2026", "excerpt": "سجلت وزارة الصحة اليمنية في عدن وفاة 111 طفلا جراء الإصابة بالحصبة خلال عام 2026 في المناطق الخاضعة لسيطرة الحكومة المعترف بها دوليا، فيما ...", "image": "", "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261224-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D8%A8%D8%A9-%D9%88%D9%81%D8%A7%D8%A9-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA-%D8%AA%D9%81%D8%B4%D9%8A-%D8%A7%D9%84%D8%A3%D9%88%D8%A8%D8%A6%D8%A9-%D8%A7%D9%84%D8%AA%D8%B7%D8%B9%D9%8A%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86", "publisher": "France 24", "published_at": "2026-12-28 20:27:01", "category": ""}, {"title": "ما دور السعودية والإمارات في اليمن؟", "excerpt": "بعد اتهامات سعودية مباشرة لأبوظبي \"الشقيقة\" بالوقوف خلف تحركات عسكرية في شرق اليمن، وقرارات تصعيدية غير مسبوقة من الحكومة اليمنية والتحالف ...", "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/12ee/live/87e8c900-e61f-11f0-ba84-11119e07236b.jpg", "link": "https://www.bbc.com/arabic/articles/cn5l501r46do", "publisher": "BBC", "published_at": "2026-12-28 20:27:05", "category": ""}, {"title": "اليمن.. منع الشاحنات المتجهة إلى صنعاء عبر الضالع للضغط على الحوثيين", "excerpt": "تصاعدت \"حرب الطرق\" في اليمن، مع إعلان قوات تابعة للحكومة اليمنية منع مرور الشاحنات التجارية المتجهة إلى مناطق سيطرة الحوثيين عبر محافظة الضالع، في محاولة للضغط على الجماعة لفك الحصار الذي تفرضه على مد ...", "image": "http://www.bing.com/th?id=ONUT.9JP_Uy0pdyzyKKugsXveMQ&pid=News", "link": "https://asharq.com/sub-live/politics/66302/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D9%87%D8%A9-%D8%A5%D9%84%D9%89-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%B6%D8%A7%D9%84%D8%B9-%D9%84%D9%84%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86/", "publisher": "الشرق للأخبار", "published_at": "2026-12-28 20:27:08", "category": ""}, {"title": "عاجل.. غارات جوية تستهدف مواقع لمليشيات الحوثي في ماوية بتعز", "excerpt": "شنّ الطيران الحربي، مساء الاثنين، سلسلة غارات جوية استهدفت مواقع لمليشيات الحوثي في منطقة باهر التابعة لمديرية ماوية بمحافظة تعز. وأفادت مصادر محلية ب", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/018af29a-4b64-4686-aefc-9f6ddad7cb78.jpg", "link": "https://www.adngad.net/news/911558", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:11", "category": ""}, {"title": "بتنسيق أمني مشترك بين شرطتي شبوة وحضرموت الساحل.. ضبط مُتهم محكوم بالإعدام ومُتهم بنهب طقم عسكري", "excerpt": "​في ظل التنسيق الأمني المشترك بين شرطة محافظة شبوة وشرطة محافظة حضرموت الساحل، وبإشراف ومتابعة مدير عام شرطة محافظة شبوة، العميد الركن عبدالله صالح بر", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/8ad03d41-2753-4f74-933b-f15d117f6309.jpg", "link": "https://www.adngad.net/news/911557", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:14", "category": ""}, {"title": "مشروع عدن الوطني يشارك في وقفة التضامن مع تعز والصبيحة.. ونائب رئيس المشروع يقود الحشود", "excerpt": "شارك مشروع عدن الوطني في الوقفة الجماهيرية التضامنية مع أبناء تعز والصبيحة، التي دعا إليها معالي وزير الدولة محافظ العاصمة عدن الأستاذ عبدالرحمن شيخ،", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/ff41b358-c662-450d-8116-beda5f9c60c0.jpg", "link": "https://www.adngad.net/news/911556", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:17", "category": ""}, {"title": "المستشار الأغبري يناشد رئيس الوزراء التدخل لتنفيذ حكم قضائي بإزالة بناء مستحدث في أرض تابعة للدولة بعدن", "excerpt": "وجّه المستشار عبد الواسع أحمد محمد الأغبري مناشدة عاجلة إلى دولة رئيس مجلس الوزراء الدكتور شايع محسن الزنداني، دعاه فيها إلى التدخل والتوجيه للجهات ال", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/bac97d5c-42a5-4448-9b7f-bafc115a3c0e.jpg", "link": "https://www.adngad.net/news/911555", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:19", "category": ""}, {"title": "العاصمة عدن تثمن دعم السعودية وقيادتها التنموي والإنساني وتوجه رسائل عديدة", "excerpt": "وجهت السلطة المحلية بالعاصمة عدن، ممثلة بوزير الدولة محافظ العاصمة، عبد الرحمن شيخ، رسائل شكر وتقدير إلى المملكة العربية السعودية وقيادتها، تثمينًا لم", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/023f278a-7427-4041-ad32-7c5a66532563.jpg", "link": "https://www.adngad.net/news/911554", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:24", "category": ""}, {"title": "السلطة المحلية والمكتب التنفيذي بمديرية مرخة العليا تنعي وفاة الشيخ والمرجع القبلي البارز القيل صالح بن عبدالله القبالي (الجحنون) مدير عام المديرية السابق", "excerpt": "نعت السلطة المحلية والمكتب التنفيذي بمديرية مرخة العليا بمحافظة شبوة وفاة الشيخ صالح بن عبدالله القبالي (الجحنون) مدير عام مديرية مرخة العليا السابق أ", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/e4075264-b1f6-434f-9066-0dbed027e4f3.jpg", "link": "https://www.adngad.net/news/911553", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:27", "category": ""}, {"title": "السلطة المحلية بعدن تثمن دعم السعودية وقيادتها التنموي والإنساني وتوجه رسائل عديدة", "excerpt": "وجّهت السلطة المحلية بالعاصمة عدن، ممثلة بوزير الدولة محافظ العاصمة، عبد الرحمن شيخ، رسائل شكر وتقدير إلى المملكة العربية السعودية وقيادتها، تثمينًا ل", "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/08454aa0-5d75-4d3f-a53f-4a7e6188b80f.jpg", "link": "https://www.adngad.net/news/911552", "publisher": "عدن الغد", "published_at": "2026-12-28 20:27:30", "category": ""}, {"title": "رئاسة الجمهورية تنعي للشعب اليمني القائد الجسور اللواء حمدي شكري", "excerpt": "", "image": "http://www.sabanew.net/upload/thumbs/179846899248166756.jpeg", "link": "http://www.sabanew.net/viewstory/158502", "publisher": "وكالة الأنباء اليمنية سبأ", "published_at": "2026-12-28 20:27:33", "category": ""}, {"title": "القوات المسلحة تنفذ 1021 عملية ضد مواقع وتجمعات المليشيا وتُحيد 664 عنصراً حوثياً بتعز بين قتيل وجريح", "excerpt": "", "image": "http://www.sabanew.net/upload/thumbs/179847802335674747.jpeg", "link": "http://www.sabanew.net/viewstory/158516", "publisher": "وكالة الأنباء اليمنية سبأ", "published_at": "2026-12-28 20:27:35", "category": ""}, {"title": "وزير النفط والمعادن يتفقد سير العمل في الإدارة العامة لشركة النفط اليمنية", "excerpt": "", "image": "http://www.sabanew.net/upload/thumbs/sabanew.png", "link": "http://www.sabanew.net/viewstory/158514", "publisher": "وكالة الأنباء اليمنية سبأ", "published_at": "2026-12-28 20:27:37", "category": ""}, {"title": "مركز دراسات المرأة بجامعة عدن يدشن خمس مساحات آمنة مجتمعية لبناء السلام", "excerpt": "", "image": "http://www.sabanew.net/upload/thumbs/179847619840118548.jpeg", "link": "http://www.sabanew.net/viewstory/158513", "publisher": "وكالة الأنباء اليمنية سبأ", "published_at": "2026-12-28 20:27:39", "category": ""}];
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const imgUrl=it=>String(it.image||'').replace(/^http:/,'https:');
 function ago(t){const d=(Date.now()-new Date(t))/1e3;if(!isFinite(d)||d<0)return'';if(d<3600)return'قبل '+Math.max(1,Math.round(d/60))+' دقيقة';if(d<86400)return'قبل '+Math.round(d/3600)+' ساعة';return'قبل '+Math.round(d/86400)+' يوم'}
-function img(it,cls){const u=String(it.image||'').replace(/^http:/,'https:');return u?`<img ${cls||''} src="${esc(u)}" alt="" loading="lazy" onerror="this.remove()">`:''}
-function render(items){
+document.getElementById('today').textContent=new Date().toLocaleDateString('ar-YE',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+function render(items,gen){
   if(!items||!items.length)return;
   const h=items[0];
-  document.getElementById('ticker').textContent='عاجل: '+h.title;
-  document.getElementById('hero').innerHTML=`${img(h)}<div class="pad"><span class="badge">الأحدث الآن</span>
-    <h2><a href="${esc(h.link)}" target="_blank" rel="noopener">${esc(h.title)}</a></h2>
-    <p>${esc(h.excerpt)}</p>
-    <div class="meta"><span class="src">${esc(h.publisher||'جليم أخبار اليمن')}</span><span>${ago(h.published_at)}</span></div></div>`;
-  document.getElementById('grid').innerHTML=items.slice(1).map(it=>`
-    <article class="card">${img(it)}<div class="pad">
-      <h3><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
-      <p>${esc(it.excerpt)}</p>
-      <div class="meta"><span class="src">${esc(it.publisher||'')}</span><span>${ago(it.published_at)}</span></div>
-    </div></article>`).join('');
+  document.getElementById('ticker').innerHTML='<a href="'+esc(h.link)+'" target="_blank" rel="noopener">'+esc(h.title)+'</a>';
+  if(gen)document.getElementById('updated').textContent='آخر تحديث: '+ago(gen);
+  document.getElementById('hero').innerHTML=
+    (imgUrl(h)?'<img src="'+esc(imgUrl(h))+'" alt="" onerror="this.remove()">':'')+
+    '<div class="media-shade"></div><div class="lead-content">'+
+    '<span class="category-pill">'+esc(h.publisher||'تغطية رئيسية')+'</span>'+
+    '<h1><a href="'+esc(h.link)+'" target="_blank" rel="noopener">'+esc(h.title)+'</a></h1>'+
+    '<p>'+esc(h.excerpt)+'</p>'+
+    '<div class="story-meta"><span>'+esc(h.publisher||'')+'</span><time>'+ago(h.published_at)+'</time></div></div>';
+  document.getElementById('side').innerHTML=items.slice(1,5).map(it=>
+    '<article class="side-story"><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+
+    (imgUrl(it)?'<img src="'+esc(imgUrl(it))+'" alt="" loading="lazy" onerror="this.remove()">':'<span></span>')+
+    '<div><span class="mini-category">'+esc(it.publisher||'أخبار')+'</span><h2>'+esc(it.title)+'</h2><time>'+ago(it.published_at)+'</time></div></a></article>').join('');
+  document.getElementById('grid').innerHTML=items.slice(5).map(it=>
+    '<article class="news-card"><a class="card-image" href="'+esc(it.link)+'" target="_blank" rel="noopener">'+
+    (imgUrl(it)?'<img src="'+esc(imgUrl(it))+'" alt="" loading="lazy" onerror="this.remove()">':'')+'</a>'+
+    '<div class="card-body"><span class="mini-category">'+esc(it.publisher||'أخبار')+'</span>'+
+    '<h3><a href="'+esc(it.link)+'" target="_blank" rel="noopener">'+esc(it.title)+'</a></h3>'+
+    '<p>'+esc(it.excerpt)+'</p>'+
+    '<div class="card-meta"><span>'+esc(it.publisher||'')+'</span><time>'+ago(it.published_at)+'</time></div></div></article>').join('');
 }
 async function load(){
-  try{const r=await fetch(FEED+'?t='+Math.floor(Date.now()/300000));const d=await r.json();
-      if(d&&d.items&&d.items.length){render(d.items);return}}catch(e){}
-  render(FALLBACK);
+  try{const r=await fetch(FEED+'?t='+Math.floor(Date.now()/120000));const d=await r.json();
+      if(d&&d.items&&d.items.length){render(d.items,d.generated_at);return}}catch(e){}
+  render(FALLBACK,'');
 }
-load();setInterval(load,300000);
+load();setInterval(load,120000);
 </script>
 </body>
 </html>
