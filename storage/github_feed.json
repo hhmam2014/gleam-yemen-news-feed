@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-28T20:44:02.818449+00:00",
+  "generated_at": "2026-12-29T01:58:48.003943+00:00",
   "site_url": "https://gleamnews.wuaze.com",
   "version": "24.7.3",
-  "count": 15,
+  "count": 16,
   "items": [
     {
-      "title": "اليمن مباشر.. إدانة دولية لاستهداف الحوثيين ميناء جازان والقوات الحكومية تعلن صد هجمات بتعز",
-      "title_en": "Yemen Live.. International condemnation of the Houthis’ targeting of Jizan port, and government forces announce that attacks in Taiz have been repulsed",
-      "excerpt": "أعلنت القوات الحكومية اليمنية تحييد 298 من عناصر جماعة أنصار الله (الحوثيون)، خلال 1574 عملية استهداف بمختلف جبهات القتال، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة.",
-      "excerpt_en": "The Yemeni government forces announced the neutralization of 298 members of the Ansar Allah group (Houthis), during 1,574 targeting operations on various combat fronts, while the coalition announced the targeting of vital sources of the group in the port of Ras Issa in Hodeidah.",
-      "content": "<p>أعلنت القوات الحكومية اليمنية تحييد 298 من عناصر جماعة أنصار الله (الحوثيون)، خلال 1574 عملية استهداف بمختلف جبهات القتال، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة.</p>",
-      "image": "http://www.bing.com/th?id=ONUT.1RA-zQKk8u7LEOG3NIJUnQ&pid=News",
-      "link": "https://www.aljazeera.net/news/liveblog/2026/12/21/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a-%d9%81%d9%8a-%d8%aa%d8%b9%d8%b2-%d9%88%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa",
+      "title": "اليمن مباشر.. القوات الحكومية تعلن تنفيذ 1021 عملية ومقتل قائد المنطقة العسكرية الرابعة",
+      "title_en": "Yemen Live.. Government forces announce the implementation of 1,021 operations and the killing of the commander of the Fourth Military Region",
+      "excerpt": "القوات اليمنية تعلن تنفيذ 1021 عملية ضمن “فجر اليمن”، والحوثيون يفيدون بـ204 غارات وصواريخ على صنعاء و8 محافظات.",
+      "excerpt_en": "Yemeni forces announce the implementation of 1,021 operations within “Yemen Dawn,” and the Houthis report 204 raids and missiles on Sana’a and 8 governorates.",
+      "content": "<p>القوات اليمنية تعلن تنفيذ 1021 عملية ضمن “فجر اليمن”، والحوثيون يفيدون بـ204 غارات وصواريخ على صنعاء و8 محافظات.</p>",
+      "image": "http://www.bing.com/th?id=ONUT.JGRn7SRU7UCPV8XndP0kHg&pid=News",
+      "link": "https://www.aljazeera.net/news/liveblog/2026/12/29/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%b9%d9%84%d9%86-4",
       "publisher": "الجزيرة نت",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:02"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
       "title": "اليمن.. القوات الحكومية تتصدى لهجمات حوثية بتعز وغارات جوية على محافظات عدة",
@@ -28,7 +28,7 @@
       "publisher": "الجزيرة نت",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 1,
-      "published_at": "2026-12-28 20:44:02"
+      "published_at": "2026-12-29 01:58:47"
     },
     {
       "title": "حين أرسل عبد الناصر الجيش المصري إلى اليمن لمواجهة قوات تدعمها السعودية",
@@ -41,33 +41,7 @@
       "publisher": "BBC",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:02"
-    },
-    {
-      "title": "الحوثيون يعلنون مقتل 14 على الأقل في غارات سعودية على الحديدة، والتحالف يعلن إسقاط مسيرة في منطقة ...",
-      "title_en": "The Houthis announce the killing of at least 14 in Saudi raids on Hodeidah, and the coalition announces the downing of a march in the area...",
-      "excerpt": "أفادت وسيلتا إعلام تابعتان لحركة أنصار الله \"الحوثية\" المدعومة من إيران، بأن التحالف الذي تقوده السعودية دعماً للحكومة المعترف بها دولياً ...",
-      "excerpt_en": "Two media outlets affiliated with the Iran-backed Ansar Allah \"Houthi\" movement reported that the Saudi-led coalition in support of the internationally recognized government...",
-      "content": "<p>أفادت وسيلتا إعلام تابعتان لحركة أنصار الله &quot;الحوثية&quot; المدعومة من إيران، بأن التحالف الذي تقوده السعودية دعماً للحكومة المعترف بها دولياً ...</p>",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/2f12/live/e4bc0100-e2aa-11f1-8226-87dfa5049e9a.jpg",
-      "link": "https://www.bbc.com/arabic/articles/cmde1k1z4dd6o",
-      "publisher": "BBC",
-      "catalog_key": "ye-discovery-arab-networks",
-      "is_breaking": 1,
-      "published_at": "2026-12-28 20:44:02"
-    },
-    {
-      "title": "اليمن.. منع الشاحنات المتجهة إلى صنعاء عبر الضالع للضغط على الحوثيين",
-      "title_en": "Yemen.. Preventing trucks heading to Sanaa via Al-Dhalea to put pressure on the Houthis",
-      "excerpt": "تصاعدت \"حرب الطرق\" في اليمن، مع إعلان قوات تابعة للحكومة اليمنية منع مرور الشاحنات التجارية المتجهة إلى مناطق سيطرة الحوثيين عبر محافظة الضالع، في محاولة للضغط على الجماعة لفك الحصار الذي تفرضه على مد ...",
-      "excerpt_en": "The \"road war\" escalated in Yemen, with forces affiliated with the Yemeni government announcing that they were preventing the passage of commercial trucks heading to Houthi-controlled areas through Al-Dhalea Governorate, in an attempt to pressure the group to lift the siege it imposes on...",
-      "content": "<p>تصاعدت &quot;حرب الطرق&quot; في اليمن، مع إعلان قوات تابعة للحكومة اليمنية منع مرور الشاحنات التجارية المتجهة إلى مناطق سيطرة الحوثيين عبر محافظة الضالع، في محاولة للضغط على الجماعة لفك الحصار الذي تفرضه على مد ...</p>",
-      "image": "http://www.bing.com/th?id=ONUT.9JP_Uy0pdyzyKKugsXveMQ&pid=News",
-      "link": "https://asharq.com/sub-live/politics/66302/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D9%87%D8%A9-%D8%A5%D9%84%D9%89-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%B6%D8%A7%D9%84%D8%B9-%D9%84%D9%84%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86/",
-      "publisher": "الشرق للأخبار",
-      "catalog_key": "ye-discovery-arab-networks",
-      "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:47"
     },
     {
       "title": "اليمن: الحصبة تودي بحياة 111 طفلا مع ارتفاع الإصابات إلى أكثر من 19 ألفا خلال 2026",
@@ -80,72 +54,111 @@
       "publisher": "France 24",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:47"
     },
     {
-      "title": "لم يكن المطلوب تغيير النظام في اليمن.. بل تفكيك الدولة",
-      "title_en": "What was required was not to change the regime in Yemen... but rather to dismantle the state",
-      "excerpt": "قبل أن تُشن الحرب على اليمن عام 2015م، كانت الأرضية قد هُيئت، والمسرح قد أُعدّ، والمبررات قد جرى توفيرها، وكان الهدف يتجاوز تغيير النظام إلى إعادة اليمن إلى ما قبل الدولة. فقد جرى استدراج أحد المكونات ...",
-      "excerpt_en": "Before the war was launched on Yemen in 2015 AD, the ground had been prepared, the stage had been set, justifications had been provided, and the goal was beyond changing the regime to returning Yemen to its pre-state status. One of the components has been included...",
-      "content": "<p>قبل أن تُشن الحرب على اليمن عام 2015م، كانت الأرضية قد هُيئت، والمسرح قد أُعدّ، والمبررات قد جرى توفيرها، وكان الهدف يتجاوز تغيير النظام إلى إعادة اليمن إلى ما قبل الدولة. فقد جرى استدراج أحد المكونات ...</p>",
-      "image": "",
-      "link": "https://www.almethaq.net/news/news-69899.htm",
-      "publisher": "الميثاق نت",
+      "title": "ما دور السعودية والإمارات في اليمن؟",
+      "title_en": "What is the role of Saudi Arabia and the UAE in Yemen?",
+      "excerpt": "بعد اتهامات سعودية مباشرة لأبوظبي \"الشقيقة\" بالوقوف خلف تحركات عسكرية في شرق اليمن، وقرارات تصعيدية غير مسبوقة من الحكومة اليمنية والتحالف ...",
+      "excerpt_en": "After direct Saudi accusations against “brotherly” Abu Dhabi of being behind military movements in eastern Yemen, and unprecedented escalatory decisions by the Yemeni government and the coalition...",
+      "content": "<p>بعد اتهامات سعودية مباشرة لأبوظبي &quot;الشقيقة&quot; بالوقوف خلف تحركات عسكرية في شرق اليمن، وقرارات تصعيدية غير مسبوقة من الحكومة اليمنية والتحالف ...</p>",
+      "image": "https://ichef.bbci.co.uk/news/1200/branded_arabic/12ee/live/87e8c900-e61f-11f0-ba84-11119e07236b.jpg",
+      "link": "https://www.bbc.com/arabic/articles/cn5l501r46do",
+      "publisher": "BBC",
       "catalog_key": "ye-discovery-arab-networks",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:02"
+      "published_at": "2026-12-29 01:58:47"
     },
     {
-      "title": "رئيس قناة عدن الفضائية يعزي في استشهاد قائد المنطقة العسكرية الرابعة اللواء حمدي شكري",
-      "title_en": "The head of Aden Satellite Channel offers his condolences on the martyrdom of the Commander of the Fourth Military Region, Major General Hamdi Shukri",
-      "excerpt": "بعث رئيس قطاع التلفزيون، رئيس قناة عدن الفضائية، فارس عبدالعزيز الصبيحي، برقية عزاء ومواساة في استشهاد قائد المنطقة العسكرية الرابعة، اللواء حمدي حسن",
-      "excerpt_en": "The head of the television sector, the head of the Aden Satellite Channel, Fares Abdulaziz Al-Subaihi, sent a message of condolences and condolences on the martyrdom of the commander of the Fourth Military Region, Major General Hamdi Hassan.",
-      "content": "<p>بعث رئيس قطاع التلفزيون، رئيس قناة عدن الفضائية، فارس عبدالعزيز الصبيحي، برقية عزاء ومواساة في استشهاد قائد المنطقة العسكرية الرابعة، اللواء حمدي حسن</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/2c968c39-7b88-4abc-95ae-7e5690416324.jpg",
-      "link": "https://www.adngad.net/news/911565",
+      "title": "اليمن.. منع الشاحنات المتجهة إلى صنعاء عبر الضالع للضغط على الحوثيين",
+      "title_en": "Yemen.. Preventing trucks heading to Sanaa via Al-Dhalea to put pressure on the Houthis",
+      "excerpt": "تصاعدت \"حرب الطرق\" في اليمن، مع إعلان قوات تابعة للحكومة اليمنية منع مرور الشاحنات التجارية المتجهة إلى مناطق سيطرة الحوثيين عبر محافظة الضالع، في محاولة للضغط على الجماعة لفك الحصار الذي تفرضه على مد ...",
+      "excerpt_en": "The \"road war\" escalated in Yemen, with forces affiliated with the Yemeni government announcing that they were preventing the passage of commercial trucks heading to Houthi-controlled areas through Al-Dhalea Governorate, in an attempt to pressure the group to lift the siege it imposes on...",
+      "content": "<p>تصاعدت &quot;حرب الطرق&quot; في اليمن، مع إعلان قوات تابعة للحكومة اليمنية منع مرور الشاحنات التجارية المتجهة إلى مناطق سيطرة الحوثيين عبر محافظة الضالع، في محاولة للضغط على الجماعة لفك الحصار الذي تفرضه على مد ...</p>",
+      "image": "http://www.bing.com/th?id=ONUT.9JP_Uy0pdyzyKKugsXveMQ&pid=News",
+      "link": "https://asharq.com/sub-live/politics/66302/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D9%86%D8%B9-%D8%A7%D9%84%D8%B4%D8%A7%D8%AD%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D9%87%D8%A9-%D8%A5%D9%84%D9%89-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1-%D8%B9%D8%A8%D8%B1-%D8%A7%D9%84%D8%B6%D8%A7%D9%84%D8%B9-%D9%84%D9%84%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86/",
+      "publisher": "الشرق للأخبار",
+      "catalog_key": "ye-discovery-arab-networks",
+      "is_breaking": 0,
+      "published_at": "2026-12-29 01:58:47"
+    },
+    {
+      "title": "اليمن.. تقدم الحوثيين على الأرض: \"مكسب تكتيكي، لكنه فخ استراتيجي\"",
+      "title_en": "Yemen.. Houthi advances on the ground: “A tactical gain, but a strategic trap.”",
+      "excerpt": "التطورات الميدانية الأخيرة تشير إلى أن التحالف العسكري السعودي يواجه أزمة في اليمن. ففي الوقت الذي يتقدم فيه الحوثيون يتفكك تحالف خصومهم.",
+      "excerpt_en": "Recent field developments indicate that the Saudi military coalition is facing a crisis in Yemen. As the Houthis advance, the alliance of their opponents is disintegrating.",
+      "content": "<p>التطورات الميدانية الأخيرة تشير إلى أن التحالف العسكري السعودي يواجه أزمة في اليمن. ففي الوقت الذي يتقدم فيه الحوثيون يتفكك تحالف خصومهم.</p>",
+      "image": "https://static.dw.com/image/79217238_6.jpg",
+      "link": "https://www.dw.com/ar/%D9%81%D9%8A-%D8%B5%D8%B1%D8%A7%D8%B9%D9%87%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%AA%D8%AD%D8%AF-%D8%A7%D9%84%D8%AD%D9%81%D8%A7%D8%B8-%D8%B9%D9%84%D9%89-%D8%B4%D8%B1%D8%B9%D9%8A%D8%AA%D9%87%D8%A7/a-79979864",
+      "publisher": "dw",
+      "catalog_key": "ye-discovery-arab-networks",
+      "is_breaking": 0,
+      "published_at": "2026-12-29 01:58:48"
+    },
+    {
+      "title": "قوات الأمن الوطني الساحل بأبين تعزّي أسرة الفريق الشهيد حمدي شكري",
+      "title_en": "The National Security Forces, Abyan Coast, extend their condolences to the family of the martyr Lieutenant General Hamdi Shukri",
+      "excerpt": "بعثت قوات الأمن الوطني الساحل بمحافظة أبين ممثلة بالعقيد مهدي حنتوش ، برقية عزاء ومواساة إلى أسرة الشهيد الفريق حمدي شكري قائد المنطقة العسكرية الرابع",
+      "excerpt_en": "The Coast National Security Forces in Abyan Governorate, represented by Colonel Mahdi Hantoush, sent a message of condolences and sympathy to the family of the martyr, Lieutenant General Hamdi Shukri, Commander of the Fourth Military Region.",
+      "content": "<p>بعثت قوات الأمن الوطني الساحل بمحافظة أبين ممثلة بالعقيد مهدي حنتوش ، برقية عزاء ومواساة إلى أسرة الشهيد الفريق حمدي شكري قائد المنطقة العسكرية الرابع</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/77b7d247-b46d-469e-93e1-9dca47540625.jpg",
+      "link": "https://www.adngad.net/news/911590",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:02"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
-      "title": "الشيخ العميد عبدالرحمن عبدالله الحميقاني ينعي القائد حمدي شكري: اليمن كلها تبكيك، وما يزيدنا استشهادك إلا قوةً وثباتاً",
-      "title_en": "Sheikh Brigadier General Abdul Rahman Abdullah Al-Humayqani mourns Commander Hamdi Shukri: All of Yemen is crying for you, and your martyrdom only increases our strength and steadfastness.",
-      "excerpt": "نعى قائد محور البيضاء الجنوبي العميد عبدالرحمن عبدالله الحميقاني القائد حمدي شكري \"أبو عبدالعزيز\" الذي استشهد بعد سنوات من القتال والجراح في مواجهة مل",
-      "excerpt_en": "The commander of the southern Al-Bayda axis, Brigadier General Abdul Rahman Abdullah Al-Humayqani, mourned Commander Hamdi Shukri, “Abu Abdulaziz,” who was martyred after years of fighting and wounds in the face of militias.",
-      "content": "<p>نعى قائد محور البيضاء الجنوبي العميد عبدالرحمن عبدالله الحميقاني القائد حمدي شكري &quot;أبو عبدالعزيز&quot; الذي استشهد بعد سنوات من القتال والجراح في مواجهة مل</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/edd5a13f-4919-4927-bcac-276aa08c401f.jpg",
-      "link": "https://www.adngad.net/news/911564",
+      "title": "الخنبشي يؤكد اهمية تعزيز دور البعثات الدبلوماسية في رعاية المواطنين اليمنيين بالخارج",
+      "title_en": "Al-Khanbashi stresses the importance of strengthening the role of diplomatic missions in caring for Yemeni citizens abroad",
+      "excerpt": "اكد عضو مجلس القيادة الرئاسي محافظ حضرموت، سالم أحمد الخنبشي، اهمية تعزيز دور البعثات الدبلوماسية في رعاية المواطنين اليمنيين بالخارج، ومتابعة احتياجا",
+      "excerpt_en": "A member of the Presidential Leadership Council, Governor of Hadhramaut, Salem Ahmed Al-Khanbashi, stressed the importance of strengthening the role of diplomatic missions in caring for Yemeni citizens abroad, and following up on their needs.",
+      "content": "<p>اكد عضو مجلس القيادة الرئاسي محافظ حضرموت، سالم أحمد الخنبشي، اهمية تعزيز دور البعثات الدبلوماسية في رعاية المواطنين اليمنيين بالخارج، ومتابعة احتياجا</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/a3778500-a53d-43e7-9073-37c2fb833b5c.jpg",
+      "link": "https://www.adngad.net/news/911589",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:02"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
-      "title": "محاضرة عسكرية بجول القراشم تعزز الوعي الديني والروح المعنوية للمقاتلين",
-      "title_en": "A military lecture by Juul Al-Qarashem enhances religious awareness and morale of fighters",
-      "excerpt": "نظّم التوجيه المعنوي بمعسكر الأدواس، اليوم، محاضرة توعوية بعنوان «حماة الوطن وحراس العقيدة»، لأفراد نقطة جول القراشم العسكرية، التابعة للمعسكر، ألقاها",
-      "excerpt_en": "Today, the Moral Guidance at Al-Adwas Camp organized an awareness lecture entitled “Protectors of the Homeland and Guardians of the Faith,” for members of the Gul Al-Qarashem Military Point, affiliated with the camp, which he delivered.",
-      "content": "<p>نظّم التوجيه المعنوي بمعسكر الأدواس، اليوم، محاضرة توعوية بعنوان «حماة الوطن وحراس العقيدة»، لأفراد نقطة جول القراشم العسكرية، التابعة للمعسكر، ألقاها</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/b06f8ec7-90ee-4846-b320-12523c408417.jpg",
-      "link": "https://www.adngad.net/news/911562",
+      "title": "المفلحي يعزي في استشهاد الشاب وليد عبدالناصر التركي في جبهة كرش",
+      "title_en": "Al-Muflahi offers his condolences for the martyrdom of the young man Walid Abdel Nasser al-Turki on the Karsh front",
+      "excerpt": "بعث مستشار رئيس مجلس القيادة الرئاسي ومحافظ عدن الأسبق، الشيخ عبدالعزيز بن عبدالحميد المفلحي، برقية عزاء ومواساة إلى أسرة الشهيد الشاب وليد عبدالناصر",
+      "excerpt_en": "The advisor to the Chairman of the Presidential Leadership Council and former Governor of Aden, Sheikh Abdulaziz bin Abdulhamid Al-Maflhi, sent a message of condolences and sympathy to the family of the young martyr Walid Abdel Nasser.",
+      "content": "<p>بعث مستشار رئيس مجلس القيادة الرئاسي ومحافظ عدن الأسبق، الشيخ عبدالعزيز بن عبدالحميد المفلحي، برقية عزاء ومواساة إلى أسرة الشهيد الشاب وليد عبدالناصر</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/7b1f10ac-d271-4fa8-98c5-920bf66f5d79.jpg",
+      "link": "https://www.adngad.net/news/911588",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:02"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
-      "title": "بارباع يبحث ترتيبات إقامة المعرض الرمضاني بوادي حضرموت",
-      "title_en": "Barbaa discusses arrangements for holding the Ramadan exhibition in Wadi Hadhramaut",
-      "excerpt": "ترأس وكيل محافظة حضرموت لشؤون مديريات الوادي والصحراء، الأستاذ جمعان سالمين بارباع، صباح اليوم الاثنين، اجتماع تنسيقي مشترك لمناقشة الترتيبات والإجراء",
-      "excerpt_en": "On Monday morning, the Undersecretary of Hadhramaut Governorate for the Affairs of the Valley and Desert Directorates, Mr. Jamaan Salmin Barbaa, chaired a joint coordination meeting to discuss the arrangements and procedures.",
-      "content": "<p>ترأس وكيل محافظة حضرموت لشؤون مديريات الوادي والصحراء، الأستاذ جمعان سالمين بارباع، صباح اليوم الاثنين، اجتماع تنسيقي مشترك لمناقشة الترتيبات والإجراء</p>",
-      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/7e0e6391-24bb-4f69-a6ea-5b851311ddf2.jpg",
-      "link": "https://www.adngad.net/news/911561",
+      "title": "تعز تطلق اسم الشهيد حمدي شكري على أحد شوارعها الرئيسية تخليداً لتضحياته البطولية",
+      "title_en": "Taiz names one of its main streets after the martyr Hamdi Shukri in commemoration of his heroic sacrifices",
+      "excerpt": "أعلنت السلطة المحلية بمحافظة تعز، تسمية أحد الشوارع الرئيسية في المدينة باسم الشهيد البطل الفريق اول حمدي شكري، تخليداً لذكراه، وعرفاناً بأدواره الوطن",
+      "excerpt_en": "The local authority in Taiz Governorate announced the naming of one of the main streets in the city after the heroic martyr, Lieutenant General Hamdi Shukri, in commemoration of his memory and in recognition of his roles in the homeland.",
+      "content": "<p>أعلنت السلطة المحلية بمحافظة تعز، تسمية أحد الشوارع الرئيسية في المدينة باسم الشهيد البطل الفريق اول حمدي شكري، تخليداً لذكراه، وعرفاناً بأدواره الوطن</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/9c462c90-e63f-4dc5-bd62-7140f6b65a6f.jpg",
+      "link": "https://www.adngad.net/news/911586",
       "publisher": "عدن الغد",
       "catalog_key": "ye-adngad",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:46"
+    },
+    {
+      "title": "مجلس إدارة البنك المركزي يناقش مستجدات الأوضاع الاقتصادية والمالية والنقدية",
+      "title_en": "The Board of Directors of the Central Bank discusses developments in the economic, financial and monetary conditions",
+      "excerpt": "ناقش مجلس إدارة البنك المركزي اليمني، يوم الاثنين، في اجتماعه الدوري الحادي عشر والأخير للعام 2026م، برئاسة محافظ البنك المركزي، رئيس مجلس الإدارة، أح",
+      "excerpt_en": "On Monday, in its eleventh and final regular meeting for the year 2026, the Board of Directors of the Central Bank of Yemen, chaired by the Governor of the Central Bank, Chairman of the Board of Directors, discussed...",
+      "content": "<p>ناقش مجلس إدارة البنك المركزي اليمني، يوم الاثنين، في اجتماعه الدوري الحادي عشر والأخير للعام 2026م، برئاسة محافظ البنك المركزي، رئيس مجلس الإدارة، أح</p>",
+      "image": "https://www.adngad.net/UploadFiles/2026/Dec/28/123970f5-8b37-4c1e-98e9-411f8fbdd9e7.jpg",
+      "link": "https://www.adngad.net/news/911585",
+      "publisher": "عدن الغد",
+      "catalog_key": "ye-adngad",
+      "is_breaking": 0,
+      "published_at": "2026-12-29 01:58:46"
     },
     {
       "title": "رئاسة الجمهورية تنعي للشعب اليمني القائد الجسور اللواء حمدي شكري",
@@ -158,7 +171,7 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
       "title": "القوات المسلحة تنفذ 1021 عملية ضد مواقع وتجمعات المليشيا وتُحيد 664 عنصراً حوثياً بتعز بين قتيل وجريح",
@@ -171,7 +184,7 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
       "title": "وزير النفط والمعادن يتفقد سير العمل في الإدارة العامة لشركة النفط اليمنية",
@@ -184,7 +197,7 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:46"
     },
     {
       "title": "مركز دراسات المرأة بجامعة عدن يدشن خمس مساحات آمنة مجتمعية لبناء السلام",
@@ -197,7 +210,7 @@
       "publisher": "وكالة الأنباء اليمنية سبأ",
       "catalog_key": "ye-sabanew",
       "is_breaking": 0,
-      "published_at": "2026-12-28 20:44:01"
+      "published_at": "2026-12-29 01:58:46"
     }
   ]
 }
